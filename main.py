@@ -37,7 +37,7 @@ GEMINI_MODELS = [
     model.strip()
     for model in os.getenv(
         "GEMINI_MODELS",
-        "gemini-2.5-flash,gemini-2.5-flash-lite",
+        "gemini-3.5-flash,gemini-3.1-flash-lite",
     ).split(",")
     if model.strip()
 ]
